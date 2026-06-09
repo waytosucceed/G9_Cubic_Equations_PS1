@@ -1,0 +1,359 @@
+    {
+      "heading": "G9_Cubic Equations: Core Concepts, Rearrangement, and Factoring by Grouping",
+  "topics": [
+    {
+      "heading": "Cubic Equations: Core Concepts, Rearrangement, and Factoring by Grouping",
+      "questions": [
+
+  {
+    "questionNo": 1,
+    "question": [
+      "A cubic equation is defined by the highest power of its variable. Which of the following expressions represents a cubic polynomial in standard form?"
+    ],
+    "options": [
+      "5x² - 4x + 1 = 0",
+      "7x - 12 = 0",
+      "2x³ + 5x - 8 = 0",
+      "3x⁴ + x³ - 2x = 0"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "According to the Fundamental Theorem of Algebra applied to the standard cubic equation <br>ax³ + bx² + cx + d = 0<br>, what is the maximum number of real roots that can be found?",
+      "<br>A cubic equation can have a maximum of ______ real roots."
+    ],
+    "input": [""],
+    "answer": ["3"]
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "When a cubic equation only contains an x³ term and a constant, we can solve it by rearranging and taking the cube root.<br> Solve the equation x³ - 125 = 0."
+    ],
+    "options": [
+      "x = 25",
+      "x = 5",
+      "x = 15",
+      "x = -5"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "Solve the equation <br>3x³ + 24 = 0 <br>using the rearrangement method. Remember that you can take the cube root of a negative number!",
+      "<br>x = ______"
+    ],
+    "input": [""],
+    "answer": ["-2"]
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "Factoring by grouping involves pairing terms together to find a common factor. Look at the equation <br>x³ + 4x² - 25x - 100 = 0.<br> If we group the first two terms and the last two terms, what is the fully factorised form?"
+    ],
+    "options": [
+      "(x² - 25)(x + 4) = 0",
+      "(x - 5)(x + 5)(x + 4) = 0",
+      "(x - 25)(x + 4) = 0",
+      "(x² + 4)(x - 25) = 0"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 6,
+    "question": [
+      "Find the real roots of the cubic equation <br>x³ - 7x² + 9x - 63 = 0 <br>by using the grouping method.",
+      "<br>The only real root is x = ______."
+    ],
+    "input": [""],
+    "answer": ["7"]
+  },
+  {
+    "questionNo": 7,
+    "question": [
+      "Rearrange and solve the cubic equation involving fractions: <br>27x³ - 64 = 0."
+    ],
+    "options": [
+      [
+        "x = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "3",
+            "denominator": "4"
+          }
+        }
+      ],
+      [
+        "x = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "4",
+            "denominator": "3"
+          }
+        }
+      ],
+      [
+        "x = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "16",
+            "denominator": "3"
+          }
+        }
+      ],
+      [
+        "x = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "4",
+            "denominator": "3"
+          }
+        }
+      ]
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 8,
+    "question": [
+      "Identify the missing coefficient 'b' in the cubic equation<br> 4x³ + 7x - 15 = 0 when written in the standard form <br>ax³ + bx² + cx + d = 0.",
+      "<br>The value of b is ______."
+    ],
+    "input": [""],
+    "answer": ["0"]
+  },
+  {
+    "questionNo": 9,
+    "question": [
+      "Solve the following equation by factoring out the highest common factor first:<br> 5x³ - 45x = 0."
+    ],
+    "options": [
+      "x = 3, x = -3",
+      "x = 0, x = 9",
+      "x = 0, x = 3, x = -3",
+      "x = 5, x = 9"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 10,
+    "question": [
+      "Solve the cubic equation given in a grouped format: <br>(x - 2)³ = 216"
+    ],
+    "options": [
+      "x = 8",
+      "x = 4",
+      "x = 6",
+      "x = -4"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 11,
+    "question": [
+      "Use the factoring by grouping method to find all real roots of the equation <br>3x³ - 5x² - 12x + 20 = 0"
+    ],
+    "options": [
+      [
+        "x = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "5",
+            "denominator": "3"
+          }
+        },
+        ", x = 2, x = -2"
+      ],
+      [
+        "x = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "3",
+            "denominator": "5"
+          }
+        },
+        ", x = 4, x = -4"
+      ],
+      [
+        "x = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "5",
+            "denominator": "3"
+          }
+        },
+        ", x = 4"
+      ],
+      [
+        "x = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "5",
+            "denominator": "3"
+          }
+        },
+        ", x = 2, x = -2"
+      ]
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 12,
+    "question": [
+      "Rearrange and solve the cubic equation involving decimals: <br>x³ - 0.027 = 0.",
+      "<br>x = 0.______"
+    ],
+    "input": [""],
+    "answer": ["3"]
+  },
+  {
+    "questionNo": 13,
+    "question": [
+      "Solve the equation <br>125x³ + 8 = 0."
+    ],
+    "options": [
+      [
+        "x = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "2",
+            "denominator": "5"
+          }
+        }
+      ],
+      [
+        "x = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "2",
+            "denominator": "5"
+          }
+        }
+      ],
+      [
+        "x = ",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "5",
+            "denominator": "2"
+          }
+        }
+      ],
+      [
+        "x = -",
+        {
+          "fraction": {
+            "whole": "",
+            "numerator": "5",
+            "denominator": "2"
+          }
+        }
+      ]
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 14,
+    "question": [
+      "Factoring by grouping can sometimes leave you with a non-factorable quadratic. Find the exact real root of<br> x³ + 4x² + 7x + 28 = 0.",
+      "<br>The real root is x = -______."
+    ],
+    "input": [""],
+    "answer": ["4"]
+  },
+  {
+    "questionNo": 15,
+    "question": [
+      "An industrial storage crate is perfectly cubic in shape. If the total internal volume it can hold is 512 m³, what is the length of one side of the crate?"
+    ],
+    "options": [
+      "6 m",
+      "7 m",
+      "8 m",
+      "9 m"
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 16,
+    "question": [
+      "Determine all the real roots of the fully factorised cubic equation <br>(x - 4)(x + 1)(x - 9) = 0."
+    ],
+    "options": [
+      "x = -4, x = 1, x = -9",
+      "x = 4, x = -1, x = 9",
+      "x = 4, x = 1, x = 9",
+      "x = -4, x = -1, x = -9"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 17,
+    "question": [
+      "Find all the real roots of the partially factorised cubic equation <br>(x + 2)(x² - 9x + 14) = 0."
+    ],
+    "options": [
+      "x = -2, x = 2, x = 7",
+      "x = 2, x = -2, x = -7",
+      "x = -2, x = -7, x = -14",
+      "x = 2, x = 7"
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 18,
+    "question": [
+      "The cubic equation (x - 8)²(x + 3) = 0 has a repeated root. Identify the roots and state how many times the repeated root occurs.",
+      "<br>The root x = ______ is repeated exactly ______ times, and the other distinct root is x = -3."
+    ],
+    "input": ["", ""],
+    "answer": ["8", "2"]
+  },
+  {
+    "questionNo": 19,
+    "question": [
+      "Determine the real roots of the cubic equation <br>(x - 7)(x² + 3x + 8) = 0."
+    ],
+    "options": [
+      "x = 7, x = -1, x = 8",
+      "x = 7 only",
+      "x = -7 only",
+      "x = 7, x = -3, x = -8"
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 20,
+    "question": [
+      "A cubic equation is given as <br>(x + 5)(x² + 10x + 25) = 0.<br> Find the real roots and state any repetitions."
+    ],
+    "options": [
+      "x = -5 (repeated exactly 3 times)",
+      "x = 5 (repeated exactly 3 times)",
+      "x = -5 (repeated exactly 2 times) and x = 5",
+      "x = -5, x = -10, x = 10"
+    ],
+    "answer": 0
+  }
+
+
+]
+
+
+    }
+  ]
+}
